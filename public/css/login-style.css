@@ -1,0 +1,262 @@
+:root {
+  --primary-color: #4e73df;
+  --primary-dark: #3a56b0;
+  --secondary-color: #f8f9fc;
+  --text-color: #5a5c69;
+  --text-muted: #858796;
+  --light-gray: #eaecf4;
+  --white: #ffffff;
+  --shadow: 0 0.15rem 1.75rem 0 rgba(58, 59, 69, 0.15);
+  --input-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--secondary-color);
+  color: var(--text-color);
+  height: 100vh;
+  overflow: hidden;
+}
+
+.login-container {
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Left side - Image */
+.login-image {
+  background-image: url('/Assets/img/DOLLA-removebg-preview.png');
+  background-size: cover;
+  background-position: center;
+  height: 100%;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-image .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, rgba(78, 115, 223, 0.9) 0%, rgba(58, 86, 176, 0.9) 100%);
+  z-index: 1;
+}
+
+.image-text {
+  position: relative;
+  z-index: 2;
+  color: var(--white);
+  text-align: center;
+  padding: 2rem;
+}
+
+.image-text h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.image-text p {
+  font-size: 1.1rem;
+  font-weight: 300;
+  max-width: 80%;
+  margin: 0 auto;
+}
+
+/* Right side - Login Form */
+.login-form-container {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  background-color: var(--white);
+}
+
+.login-form-wrapper {
+  width: 100%;
+  max-width: 450px;
+}
+
+.brand-logo {
+  display: flex;
+  align-items: center;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--primary-color);
+}
+
+.brand-logo i {
+  font-size: 1.8rem;
+  margin-right: 0.75rem;
+}
+
+.login-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.login-subtitle {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.form-label {
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.input-group-text {
+  background-color: var(--white);
+  border-right: none;
+  color: var(--text-muted);
+}
+
+.form-control {
+  border-left: none;
+  padding: 0.75rem 1rem;
+  font-size: 0.95rem;
+}
+
+.form-control:focus {
+  box-shadow: var(--input-shadow);
+  border-color: #d1d3e2;
+}
+
+.password-toggle {
+  cursor: pointer;
+  border-left: none;
+}
+
+.forgot-password {
+  font-size: 0.85rem;
+  color: var(--primary-color);
+  text-decoration: none;
+}
+
+.forgot-password:hover {
+  text-decoration: underline;
+}
+
+.form-check-label {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.login-btn {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+  padding: 0.75rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.login-btn:hover {
+  background-color: var(--primary-dark);
+  border-color: var(--primary-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(78, 115, 223, 0.25);
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.divider::before,
+.divider::after {
+  content: '';
+  flex: 1;
+  border-bottom: 1px solid var(--light-gray);
+}
+
+.divider span {
+  padding: 0 1rem;
+}
+
+.social-login {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.social-btn {
+  padding: 0.6rem;
+  font-size: 0.9rem;
+  border-color: var(--light-gray);
+  transition: all 0.3s ease;
+}
+
+.social-btn:hover {
+  background-color: var(--light-gray);
+  transform: translateY(-2px);
+}
+
+.register-text {
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.register-text a {
+  color: var(--primary-color);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.register-text a:hover {
+  text-decoration: underline;
+}
+
+.invalid-feedback {
+  font-size: 0.85rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 991.98px) {
+  .login-form-container {
+      padding: 1.5rem;
+  }
+  
+  .login-title {
+      font-size: 1.5rem;
+  }
+  
+  body {
+      overflow-y: auto;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .login-form-container {
+      padding: 1rem;
+  }
+  
+  .social-login {
+      grid-template-columns: 1fr;
+  }
+  
+  .login-title {
+      font-size: 1.3rem;
+  }
+  
+  .login-subtitle {
+      font-size: 0.9rem;
+  }
+}
